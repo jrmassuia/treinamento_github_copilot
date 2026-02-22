@@ -1,0 +1,56 @@
+<component name="InspectionProjectProfileManager">
+  <profile version="1.0">
+    <option name="myName" value="Project Default" />
+    <inspection_tool class="PyPackageRequirementsInspection" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoredPackages">
+        <list>
+          <option value="keyboard" />
+          <option value="matplotlib" />
+          <option value="mss" />
+          <option value="numpy" />
+          <option value="Pillow" />
+          <option value="psutil" />
+          <option value="pyautogui" />
+          <option value="pydivert" />
+          <option value="pygetwindow" />
+          <option value="pyserial" />
+          <option value="pytesseract" />
+          <option value="screeninfo" />
+          <option value="pywin32" />
+          <option value="opencv-python" />
+          <option value="cffi" />
+          <option value="attrs" />
+          <option value="jinja2" />
+          <option value="setuptools" />
+          <option value="six" />
+          <option value="pynput" />
+          <option value="wcwidth" />
+          <option value="PyMsgBox" />
+          <option value="pyperclip" />
+          <option value="MouseInfo" />
+          <option value="PyScreeze" />
+          <option value="pytweening" />
+          <option value="packaging" />
+          <option value="pyparsing" />
+          <option value="prettytable" />
+          <option value="PyRect" />
+          <option value="easyocr" />
+          <option value="camelot-py" />
+          <option value="tabula-py" />
+          <option value="requests" />
+          <option value="interception" />
+          <option value="pathfinding" />
+          <option value="pymem" />
+          <option value="flask" />
+          <option value="frida" />
+          <option value="discord.py" />
+          <option value="mitmproxy" />
+          <option value="cryptography" />
+          <option value="fastapi" />
+          <option value="uvicorn" />
+          <option value="pydantic" />
+        </list>
+      </option>
+    </inspection_tool>
+  </profile>
+</component>
